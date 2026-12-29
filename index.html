@@ -61,20 +61,16 @@ body {
   align-items: center;
 }
 
-/* Ícone chapado: --logo-corte é sempre a cor de fundo do header */
+/* Ícone chapado de cor única: --logo-corte é sempre a cor de fundo do header */
 .site-logo {
-  --logo-base:  #FFFFFF;
-  --logo-apoio: #A9C8F0;
-  --logo-moeda: #FFD166;
+  --logo-cor:   #FFFFFF;
   --logo-corte: var(--primary);
   display: block;
   flex-shrink: 0;
   width: 30px;
   height: 38px;
+  fill: var(--logo-cor);
 }
-.site-logo .base  { fill: var(--logo-base); }
-.site-logo .apoio { fill: var(--logo-apoio); }
-.site-logo .moeda { fill: var(--logo-moeda); }
 .site-logo .corte { fill: var(--logo-corte); }
 .site-logo .traco { fill: none; stroke: var(--logo-corte); stroke-linecap: round; stroke-linejoin: round; }
 
@@ -508,7 +504,7 @@ body {
 
 [data-theme="light"] { color-scheme: light; }
 [data-theme="dark"] .site-header { background: #111827; border-bottom-color: #1E293B; }
-[data-theme="dark"] .site-logo { --logo-base: #E2E8F0; --logo-apoio: #6FA3E0; --logo-moeda: #E9B949; --logo-corte: #111827; }
+[data-theme="dark"] .site-logo { --logo-cor: #E2E8F0; --logo-corte: #111827; }
 [data-theme="dark"] .fiscal-table tr.row-total td { background: var(--surface-alt); }
 [data-theme="dark"] .badge-green { border-color: #1A4A35; }
 [data-theme="dark"] .badge-red   { border-color: #4A1A1A; }
@@ -563,14 +559,14 @@ body {
     <div class="site-brand">
       <svg class="site-logo" viewBox="150 104 312 400" role="img" aria-label="IR Retido">
         <!-- prancheta -->
-        <rect class="base" x="180" y="158" width="258" height="336" rx="20"/>
+        <rect x="180" y="158" width="258" height="336" rx="20"/>
         <path class="corte" d="M226 146h166v34a18 18 0 0 1-18 18H244a18 18 0 0 1-18-18z"/>
-        <path class="base" d="M238 156a18 18 0 0 1 18-18h16a38 38 0 0 1 74 0h16a18 18 0 0 1 18 18v16a12 12 0 0 1-12 12H250a12 12 0 0 1-12-12z"/>
+        <path d="M238 156a18 18 0 0 1 18-18h16a38 38 0 0 1 74 0h16a18 18 0 0 1 18 18v16a12 12 0 0 1-12 12H250a12 12 0 0 1-12-12z"/>
         <circle class="corte" cx="309" cy="150" r="9"/>
         <path class="traco" stroke-width="15" d="M218 222h48M242 222v48M285 270l24-48 24 48M294 256h30M352 222l44 48M396 222l-44 48M220 300h176M220 328h90"/>
         <!-- pilha de notas -->
         <rect class="corte" x="146" y="378" width="130" height="136"/>
-        <g class="apoio">
+        <g>
           <rect x="155" y="390" width="120" height="23" rx="11.5"/>
           <rect x="155" y="419" width="120" height="23" rx="11.5"/>
           <rect x="155" y="448" width="120" height="23" rx="11.5"/>
@@ -578,12 +574,12 @@ body {
         </g>
         <!-- calculadora -->
         <rect class="corte" x="316" y="318" width="152" height="196" rx="24"/>
-        <rect class="apoio" x="328" y="330" width="128" height="170" rx="16"/>
+        <rect x="328" y="330" width="128" height="170" rx="16"/>
         <rect class="corte" x="348" y="350" width="88" height="38" rx="7"/>
         <path class="traco" stroke-width="16" d="M390 420h4M424 420h4M390 446h4M424 446h4M390 472h4M424 472h4"/>
         <!-- moeda -->
         <circle class="corte" cx="306" cy="442" r="70"/>
-        <circle class="moeda" cx="306" cy="442" r="58"/>
+        <circle cx="306" cy="442" r="58"/>
         <path class="traco" stroke-width="12" d="M306 408v68M324 428c-2-8-9-11-18-11-11 0-18 5-18 13 0 17 37 8 37 25 0 8-8 13-19 13-10 0-17-4-19-12"/>
       </svg>
       <a class="cred-top" href="https://lucas-souto-sites.vercel.app/" target="_blank" rel="noopener">por <b class="brilho branco">Lucas Souto</b></a>
